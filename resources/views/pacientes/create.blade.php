@@ -1,0 +1,70 @@
+@extends('layouts.app')
+
+@section('title', 'Nuevo Paciente')
+
+@section('content')
+<h2>Nuevo paciente</h2>
+
+@if ($errors->any())
+<div class="alert alert-danger">
+    <ul>
+        @foreach ($errors->all() as $error)
+        <li>{{ $error }}</li>
+        @endforeach
+    </ul>
+</div>
+@endif
+
+<form method="POST" action="{{ route('pacientes.store') }}">
+    @csrf
+
+    <div class="mb-1">
+        <label>NHC:</label>
+        <input type="text" name="nhc" value="{{ old('nhc') }}" required class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-1">
+        <label>Nombre:</label>
+        <input type="text" name="nombre" value="{{ old('nombre') }}" required class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-1">
+        <label>Apellidos:</label>
+        <input type="text" name="apellidos" value="{{ old('apellidos') }}" required class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-1">
+        <label>DNI:</label>
+        <input type="text" name="dni" value="{{ old('dni') }}" required class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-1">
+        <label>Fecha de nacimiento:</label>
+        <input type="date" name="fecha_nac" value="{{ old('fecha_nac') }}" required class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-1">
+        <label>Dirección:</label>
+        <input type="text" name="direccion" value="{{ old('direccion') }}" required class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-1">
+        <label>Teléfono 1:</label>
+        <input type="text" name="telefono1" value="{{ old('telefono1') }}" required class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-1">
+        <label>Teléfono 2:</label>
+        <input type="text" name="telefono2" value="{{ old('telefono2') }}" class="form-control form-control-sm">
+    </div>
+    
+    <div class="mb-2">
+        <label>Cama:</label>
+        <input type="text" name="cama" value="{{ old('cama') }}" class="form-control form-control-sm">
+    </div>
+
+    <button type="submit" class="btn btn-aceptar btn-sm mb-1">Guardar</button>
+</form>
+
+<a href="{{ route('pacientes.index') }}" class="btn btn-volver btn-sm"">Volver al listado de pacientes</a>
+@endsection

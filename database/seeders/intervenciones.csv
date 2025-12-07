@@ -1,0 +1,5 @@
+id_int,peticion_id,responsable_id,prestacion,informe,fecha_intervencion,hora_intervencion,requiere_cura,proxima_revision
+1,2,1,"Mid-Line","Se canaliza mid-line de una luz en miembro superior derecho introducidos 18cm. Una sola punción en vena basílica. Sin incidentes. Se coloca apósito con clorhexidina.","2025-12-05","09:00",0,
+2,1,2,"PICC","Canalizado PICC de larga duración de dos luces en miembro superior izquierdo con 2cm externos tras comprobación radiológica. Apósito con clorhexidina y sello con Taurolock. Revisión en una semana.","2025-12-05","11:00",1,"2025-12-12"
+3,3,3,"Central","Se canaliza vía central yugular por no presentar calibre en miembros superiores. Catéter de dos luces con 17cm introducidos tras control radiológico. Fijación con adhesivo tisular. Permeable con sueroterapia.","2025-12-05","13:00",0,
+4,4,4,"Revisión","Tras 24h de evolución no presenta sangrado, ni signos o sintomas de infección. Mantiene apósito intacto y luz permeable bidireccional.","2025-12-05","15:00",0,

@@ -1,0 +1,86 @@
+:root {
+    --color-cabecera: #007bff;
+    --color-cabecera-agenda: #cfe2ff;
+    --color-cabecera-peticiones: #cfe2ff;
+    --color-cabecera-intervenciones: #66cdaa;
+    --color-boton-nuevo: #3399ff;
+    --color-boton-aceptar: #3CB371;
+    --color-boton-editar: #ffae42;
+    --color-boton-eliminar: #dc3545;
+    --color-boton-volver: lightgrey;
+    --color-boton-login: #3399ff;
+}
+
+main{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar{
+    background-color: var(--color-cabecera) !important;
+}
+
+.nav-link:hover {
+    background-color: rgba(0,0,0,0.1);
+    border-radius: 4px;
+}
+
+.table-agenda th{
+    background-color: var(--color-cabecera-agenda) !important;
+}
+.table-peticiones th{
+    background-color: var(--color-cabecera-peticiones) !important;
+}
+.table-intervenciones th{
+    background-color: var(--color-cabecera-intervenciones) !important;
+}
+
+.btn-nuevo{
+    background-color: var(--color-boton-nuevo) !important;
+}
+.btn-editar{
+    background-color: var(--color-boton-editar) !important;
+}
+.btn-eliminar{
+    background-color: var(--color-boton-eliminar) !important;
+}
+.btn-aceptar{
+    background-color: var(--color-boton-aceptar) !important;
+}
+.btn-volver{
+    background-color: var(--color-boton-volver) !important;
+}
+.btn-login{
+    background-color: var(--color-boton-login) !important;
+}
+
+.btn:hover {
+    filter: brightness(80%);
+    /*opacity: .90;*/
+}
+
+form input[type="text"],
+form input[type="email"],
+
+form select,
+form textarea{
+    max-width: 500px;
+    width: 100%;
+}
+
+.datos-resumen{
+    max-width: 600px;
+}
+
+.login-card{
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: drop 0.4s ease-out forwards;
+}
+
+@keyframes drop {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

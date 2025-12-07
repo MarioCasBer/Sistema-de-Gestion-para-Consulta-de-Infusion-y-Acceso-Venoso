@@ -1,0 +1,12 @@
+nhc,nombre,apellidos,dni,fecha_nac,direccion,telefono1,telefono2,cama
+301245,Francisco,Castillo López,99887766E,1955-03-11,"Calle Santa Catalina 9, 2ºC, 30206 Cartagena",868789012,678901234,1203-1
+301932,María,López Martínez,87654321X,1985-11-30,"Avenida Sierra Minera 18, 30360 La Unión",868234567,623456789,1405-2
+302580,Juan Carlos,Pérez García,12345678Z,1965-04-12,"Calle Mayor 12, 2ºB, 30201 Cartagena",968123456,612345678,2110-1
+302671,José Luis,Fernández Navarro,55667788C,1960-09-23,"Calle Real 22, 30204 Cartagena",868567890,656789012,3504-2
+302998,Miguel Ángel,Torres Ramos,55664433G,1972-05-28,"Calle Sagasta 15, 1ºD, 30208 Cartagena",968901234,690123456,BOX03
+303415,Antonio,Sánchez Ruiz,11223344A,1975-07-19,"Calle de la Feria 27, 30380 Los Alcázares",968345678,634567890,4115-1
+303554,Isabel,Navarro Ruiz,77889900H,1980-08-14,"Avenida Fontes 12, 2ºB, 30700 Torre Pacheco",868012345,601234567,BOX12
+303892,Carmen,Rubio Molina,66778899D,1978-06-17,"Avenida del Río 7, 30205 Murcia",968678901,667890123,5302-2
+304133,Ana María,Ortega Jiménez,33445566F,1988-12-02,"Plaza Romea 3, 30207 Cartagena",968890123,689012345,1507-1
+304278,Laura,García Torres,44332211B,1998-01-05,"Plaza Santo Domingo 1, 30004 Murcia",968456789,645678901,3218-2
+1230456,Frodo,Bolsón,12345678A,1900-05-12,"Bolsón Cerrado",888000001, ,

@@ -1,0 +1,11 @@
+id_pet,fecha_pet,hora_pet,paciente_nhc,peticionario_id,tipo_via,prioridad,estado,motivo_pet,observaciones,fecha_agenda,hora_agenda,created_at,updated_at
+1,2025-02-01,08:30,301245,5,PICC,alta,realizada,Quimioterapia,,2025-12-05,,2025-02-01 08:30:00,2025-02-01 08:30:00
+2,2025-02-03,09:15,301932,6,Mid-Line,urgente,realizada,Difícil acceso venoso,,2025-12-05,,2025-02-03 09:15:00,2025-02-03 09:15:00
+3,2025-02-05,10:00,302580,11,Central,alta,realizada,Nutrición parenteral,,2025-12-05,,2025-02-05 10:00:00,2025-02-05 10:00:00
+4,2025-02-08,14:45,302671,12,Revisión,normal,realizada,Tratamiento antibiótico,,2025-12-05,,2025-02-08 14:45:00,2025-02-08 14:45:00
+5,2025-02-11,08:00,304278,13,Mid-Line,alta,pendiente,Acceso difícil,,,,2025-02-11 08:00:00,2025-02-11 08:00:00
+6,2025-02-14,11:30,303892,11,PICC,alta,pendiente,Quimioterapia,,,,2025-02-14 11:30:00,2025-02-14 11:30:00
+7,2025-02-17,09:50,303415,6,Central,alta,pendiente,Nutrición parenteral,,,,2025-02-17 09:50:00,2025-02-17 09:50:00
+8,2025-02-20,12:15,304133,12,Mid-Line,normal,pendiente,Hidratación prolongada,,,,2025-02-20 12:15:00,2025-02-20 12:15:00
+9,2025-02-22,07:30,302998,5,PICC,alta,pendiente,Tratamiento antibiótico,,,,2025-02-22 07:30:00,2025-02-22 07:30:00
+10,2025-02-25,15:00,303554,13,Central,alta,pendiente,Acceso difícil,,,,2025-02-25 15:00:00,2025-02-25 15:00:00

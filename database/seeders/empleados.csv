@@ -1,0 +1,15 @@
+id_emple,nombre,apellidos,rol,servicio,telefono,email,login,password
+1,Sergio,Pérez García,enfermero,Consulta de Vias,612345678,sergio.perez@smsalud.es,sergio.perez,1234
+2,María,López Martínez,enfermero,Consulta de Vias,634567890,maria.lopez@smsalud.es,maria.lopez,1234
+3,Antonio,Sánchez Ruiz,enfermero,Consulta de Vias,678901234,antonio.sanchez@smsalud.es,antonio.sanchez,1234
+4,Laura,García Torres,enfermero,Consulta de Vias,698765432,laura.garcia@smsalud.es,laura.garcia,1234
+5,Carmen,Rubio Molina,médico,UCI,611223344,carmen.rubio@smsalud.es,carmen.rubio,1234
+6,Miguel Ángel,Torres Ramos,médico,Medicina Interna,622334455,miguel.torres@smsalud.es,miguel.torres,1234
+7,Francisco,Castillo López,celador,Urgencias,633445566,francisco.castillo@smsalud.es,francisco.castillo,1234
+8,Isabel,Navarro Ruiz,auxiliar,UCI,644556677,isabel.navarro@smsalud.es,isabel.navarro,1234
+9,Ana María,Ortega Jiménez,auxiliar,Hospital de Día,655667788,ana.ortega@smsalud.es,ana.ortega,1234
+10,José Luis,Fernández Navarro,enfermero,UCI,666778899,jl.fernandez@smsalud.es,jl.fernandez,1234
+11,Javier,Morales Gómez,médico,Oncología,677112233,javier.morales@smsalud.es,javier.morales,1234
+12,Teresa,Domínguez Ruiz,médico,Medicina Interna,688223344,teresa.dominguez@smsalud.es,teresa.dominguez,1234
+13,Alejandro,Martínez Soto,médico,Urgencias,699334455,alejandro.martinez@smsalud.es,alejandro.martinez,1234
+14,Gandalf,"El Gris","Mago de la medicina",Hechicería,000000001,Gandalf@gmail.com,Gandalf,1234
