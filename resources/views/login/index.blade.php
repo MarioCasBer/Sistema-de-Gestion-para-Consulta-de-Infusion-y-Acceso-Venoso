@@ -18,18 +18,16 @@
                 <div class="mb-3">
                     <label class="form-label">Usuario</label>
                     <input type="text" name="usuario" class="form-control" required>
+                    @error('usuario')
+                    <div class="text-danger mt-1">{{ $message }}</div>
+                    @enderror
                 </div>
                 <div class="mb-3">
                     <label class="form-label">Contraseña</label>
                     <input type="password" name="password" class="form-control" required>
-                </div>
-                <div class="mb-3">
-                    <label class="form-label">Rol</label>
-                    <select name="rol" class="form-select">
-                        <option value="enfermero">Enfermero</option>
-                        <option value="medico">Médico</option>
-                        <option value="otro">Otro</option>
-                    </select>
+                    @error('password')
+                    <div class="text-danger mt-1">{{ $message }}</div>
+                    @enderror
                 </div>
 
                 <button type="submit" class="btn btn-login w-100">Entrar</button>
