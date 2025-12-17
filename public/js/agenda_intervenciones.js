@@ -1,4 +1,4 @@
-// agenda_intervenciones.js
+//agenda_intervenciones.js
 
 function openIntervencionPanel(nhc, nombre, apellidos) {
     //Mostrar panel

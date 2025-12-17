@@ -48,7 +48,7 @@
                 <td class="d-flex gap-2 justify-content-center">
                     <a href="{{ route('empleados.edit', $empleado->id_emple) }}" class="btn btn-editar btn-sm">Editar</a>
 
-                    <form action="{{ route('empleados.destroy', $empleado->id_emple) }}" method="POST" onsubmit="return confirm('¿Está seguro de eliminar esta petición?');">
+                    <form action="{{ route('empleados.destroy', $empleado->id_emple) }}" method="POST" onsubmit="return confirm('¿Está seguro de eliminar este empleado?');">
                         @csrf
                         @method('DELETE')
                         <button type="submit" class="btn btn-eliminar btn-sm">Eliminar</button>

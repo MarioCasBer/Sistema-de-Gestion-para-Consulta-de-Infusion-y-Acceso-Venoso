@@ -51,7 +51,7 @@
 
     <div class="mb-1">
         <label for="tipo_via">Tipo de vía:</label>
-        <input type="text" name="tipo_via" id="tipo_via" value="{{ old('tipo_via') }}" required class="form-control form-control-sm">
+        <input type="text" name="tipo_via" id="tipo_via" value="{{ old('tipo_via') }}" required class="form-control form-control-sm" style="width: 150px">
         @error('tipo_via')
         <div style="color:red">{{ $message }}</div>
         @enderror
@@ -59,7 +59,7 @@
 
     <div class="mb-1">
         <label for="prioridad">Prioridad:</label>
-        <select name="prioridad" id="prioridad" required class="form-select form-select-sm">
+        <select name="prioridad" id="prioridad" required class="form-select form-select-sm" style="width: 150px">
             <option value="normal" {{ old('prioridad') == 'normal' ? 'selected' : '' }}>Normal</option>
             <option value="alta" {{ old('prioridad') == 'alta' ? 'selected' : '' }}>Alta</option>
             <option value="urgente" {{ old('prioridad') == 'urgente' ? 'selected' : '' }}>Urgente</option>

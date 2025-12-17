@@ -1,4 +1,3 @@
-// Abrir modal
 function openAgendaModal(id) {
     const modal = document.getElementById('agendaModal');
     const peticionInput = document.getElementById('modal_peticion_id');
@@ -11,7 +10,6 @@ function openAgendaModal(id) {
     modal.style.display = 'block';
 }
 
-// Cerrar modal
 function closeAgendaModal() {
     const modal = document.getElementById('agendaModal');
     modal.style.display = 'none';

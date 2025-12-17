@@ -31,7 +31,7 @@ class AgendaController extends Controller {
 
     //Asignar una petición a la agenda
     public function asignarPeticion(Peticion $peticion) {
-        // Duración según tipo de vía (simplificado)
+        //Duración según tipo de vía (simplificado)
         $duracion = $peticion->tipo_via === 'cura' ? 30 : 120;
 
         $fecha_agenda = Carbon::today();

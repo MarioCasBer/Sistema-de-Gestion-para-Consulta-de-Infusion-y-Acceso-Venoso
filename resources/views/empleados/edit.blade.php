@@ -31,17 +31,17 @@
     
     <div class="mb-1">
         <label>Rol:</label>
-        <input type="text" name="rol" value="{{ old('rol', $empleado->rol) }}" required class="form-control form-control-sm">
+        <input type="text" name="rol" value="{{ old('rol', $empleado->rol) }}" required class="form-control form-control-sm" style="width: 200px">
     </div>
     
     <div class="mb-1">
         <label>Servicio:</label>
-        <input type="text" name="servicio" value="{{ old('servicio', $empleado->servicio) }}" required class="form-control form-control-sm">
+        <input type="text" name="servicio" value="{{ old('servicio', $empleado->servicio) }}" required class="form-control form-control-sm" style="width: 200px">
     </div>
     
     <div class="mb-1">
         <label>Teléfono:</label>
-        <input type="text" name="telefono" value="{{ old('telefono', $empleado->telefono) }}" required class="form-control form-control-sm">
+        <input type="text" name="telefono" value="{{ old('telefono', $empleado->telefono) }}" required class="form-control form-control-sm" style="width: 200px">
     </div>
     
     <div class="mb-1">
@@ -50,12 +50,12 @@
     </div>
     <div class="mb-1">
         <label>Login:</label>
-        <input type="text" name="login" value="{{ old('login', $empleado->login) }}" required class="form-control form-control-sm">
+        <input type="text" name="login" value="{{ old('login', $empleado->login) }}" required class="form-control form-control-sm" style="width: 200px">
     </div>
     
     <div class="mb-2">
         <label>Contraseña:</label>
-        <input type="text" name="password" value="{{ old('password', $empleado->password) }}" required class="form-control form-control-sm">
+        <input type="text" name="password" value="{{ old('password', $empleado->password) }}" required class="form-control form-control-sm" style="width: 200px">
     </div>
 
     <button type="submit" class="btn btn-aceptar btn-sm mb-1">Actualizar</button>

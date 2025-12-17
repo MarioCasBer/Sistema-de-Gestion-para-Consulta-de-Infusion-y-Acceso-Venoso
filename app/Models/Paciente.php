@@ -18,14 +18,14 @@ class Paciente extends Model {
     }
 
     public function intervenciones() {
-        // Ajuste: se usa paciente_nhc en Peticion y peticion_id en Intervencion
+        //NOTA: se usa paciente_nhc en Peticion y peticion_id en Intervencion
         return $this->hasManyThrough(
-            Intervencion::class, // modelo final
-            Peticion::class, // modelo intermedio
-            'paciente_nhc', // clave foránea en Peticion que apunta a Paciente
-            'peticion_id', // clave foránea en Intervencion que apunta a Peticion
-            'nhc', // clave local Paciente
-            'id_pet'                 // clave local Peticion
-        )->with(['responsable', 'peticion.peticionario']); // eager load
+            Intervencion::class, //modelo final
+            Peticion::class, //modelo intermedio
+            'paciente_nhc', //clave foránea en Peticion que apunta a Paciente
+            'peticion_id', //clave foránea en Intervencion que apunta a Peticion
+            'nhc', //clave local Paciente
+            'id_pet' //clave local Peticion
+        )->with(['responsable', 'peticion.peticionario']); //eager load (a futuro)
     }
 }

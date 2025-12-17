@@ -21,7 +21,7 @@
 
     <div class="mb-1">
     <label>NHC:</label>
-    <input type="text" name="nhc" value="{{ old('nhc', $paciente->nhc) }}" required class="form-control form-control-sm">
+    <input type="text" name="nhc" value="{{ old('nhc', $paciente->nhc) }}" required class="form-control form-control-sm" style="width: 150px">
     </div>
 <div class="mb-1">
     <label>Nombre:</label>
@@ -33,11 +33,11 @@
     </div>
 <div class="mb-1">
     <label>DNI:</label>
-    <input type="text" name="dni" value="{{ old('dni', $paciente->dni) }}" required class="form-control form-control-sm">
+    <input type="text" name="dni" value="{{ old('dni', $paciente->dni) }}" required class="form-control form-control-sm" style="width: 150px">
     </div>
 <div class="mb-1">
     <label>Fecha de nacimiento:</label>
-    <input type="date" name="fecha_nac" value="{{ old('fecha_nac', $paciente->fecha_nac) }}" required class="form-control form-control-sm">
+    <input type="date" name="fecha_nac" value="{{ old('fecha_nac', $paciente->fecha_nac) }}" required class="form-control form-control-sm" style="width: 150px">
     </div>
 <div class="mb-1">
     <label>Dirección:</label>
@@ -45,15 +45,16 @@
     </div>
 <div class="mb-1">
     <label>Teléfono 1:</label>
-    <input type="text" name="telefono1" value="{{ old('telefono1', $paciente->telefono1) }}" required class="form-control form-control-sm">
+    <input type="text" name="telefono1" value="{{ old('telefono1', $paciente->telefono1) }}" required class="form-control form-control-sm" style="width: 150px">
     </div>
 <div class="mb-1">
     <label>Teléfono 2:</label>
-    <input type="text" name="telefono2" value="{{ old('telefono2', $paciente->telefono2) }}" class="form-control form-control-sm">
+    <input type="text" name="telefono2" value="{{ old('telefono2', $paciente->telefono2) }}" class="form-control form-control-sm" style="width: 150px">
     </div>
     <div class="mb-2">
     <label>Cama:</label>
-    <input type="text" name="cama" value="{{ old('cama', $paciente->cama) }}" class="form-control form-control-sm">
+    <input type="text" name="cama" value="{{ old('cama', $paciente->cama) }}" 
+           class="form-control form-control-sm" style="width: 150px">
     </div>
 
     <button type="submit" class="btn btn-aceptar btn-sm mb-1">Actualizar</button>

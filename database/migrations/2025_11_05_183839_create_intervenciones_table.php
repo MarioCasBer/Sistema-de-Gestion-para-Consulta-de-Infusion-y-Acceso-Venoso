@@ -10,7 +10,7 @@ return new class extends Migration {
         Schema::create('intervenciones', function (Blueprint $table) {
 
             // PRIMARY KEY
-            $table->increments('id_int');   // Coincide con tu modelo
+            $table->increments('id_int');
             // FOREIGN KEYS
             $table->unsignedInteger('peticion_id');
             $table->unsignedInteger('responsable_id');
